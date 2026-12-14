@@ -1,103 +1,37 @@
-<!doctype html>
-<html lang="hi">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#facc15">
-<title>UP Bike Ride | बाइक राइड बुकिंग</title>
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UP BIKE RIDE</title>
 <style>
-:root{--yellow:#facc15;--dark:#171717;--light:#f7f7f7}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;background:var(--light);color:#222}
-header{background:var(--dark);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{font-size:24px;font-weight:800}.brand span{color:var(--yellow)}
-nav a{color:white;text-decoration:none;margin-left:16px;font-size:14px}
-.hero{padding:60px 6%;background:linear-gradient(120deg,#171717 0%,#303030 70%,#4b4218 100%);color:white}
-.hero h1{font-size:clamp(32px,6vw,54px);margin:0 0 12px}.hero h1 span{color:var(--yellow)}
-.hero p{font-size:18px;line-height:1.7;max-width:650px;color:#eee}
-.btn{display:inline-block;background:var(--yellow);color:#171717;padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:700;margin:8px 8px 0 0}
-.btn.secondary{background:white}
-.wrap{max-width:1050px;margin:auto;padding:34px 6%}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:white;border-radius:14px;padding:22px;box-shadow:0 3px 14px #0000000c}
-.card h3{margin-top:0}.icon{font-size:30px}
-form{display:grid;gap:12px;max-width:650px}
-input,select{width:100%;padding:13px;border:1px solid #ccc;border-radius:8px;font-size:16px;background:white}
-button{border:0;cursor:pointer}
-.notice{background:#fff7d6;border-left:4px solid #d5a900;padding:14px;border-radius:8px;line-height:1.6}
-footer{background:#171717;color:#ddd;text-align:center;padding:24px 6%;line-height:1.8}
-.small{font-size:13px;color:#666}
-@media(max-width:600px){nav a{margin:0 10px 0 0}.hero{padding-top:42px}}
-</style>
-</head>
-<body>
-<header>
-  <div class="brand">🏍️ UP <span>BIKE RIDE</span></div>
-  <nav><a href="#booking">बुकिंग</a><a href="#driver">ड्राइवर बनें</a><a href="#contact">संपर्क</a></nav>
-</header>
-
-<section class="hero">
-  <h1>आपकी यात्रा, <span>आपकी सवारी</span></h1>
-  <p>UP Bike Ride की वेबसाइट पर आपका स्वागत है। यहां से बाइक राइड के लिए पूछताछ भेजें और ड्राइवर बनने के लिए अपनी जानकारी साझा करें।</p>
-  <a class="btn" href="#booking">बाइक राइड पूछें</a>
-  <a class="btn secondary" href="#driver">ड्राइवर रजिस्ट्रेशन</a>
-</section>
-
-<section class="wrap">
-  <h2>हमारी सुविधाएं</h2>
-  <div class="grid">
-    <div class="card"><div class="icon">🏍️</div><h3>बाइक राइड</h3><p>अपनी यात्रा के लिए बाइक राइड की उपलब्धता पूछें।</p></div>
-    <div class="card"><div class="icon">📍</div><h3>पिकअप और ड्रॉप</h3><p>शुरुआती और गंतव्य स्थान की जानकारी भेजें।</p></div>
-    <div class="card"><div class="icon">🤝</div><h3>ड्राइवर से जुड़ें</h3><p>ड्राइवर बनने के इच्छुक लोग संपर्क कर सकते हैं।</p></div>
-  </div>
-</section>
-
-<section class="wrap" id="booking">
-  <h2>बाइक राइड की पूछताछ</h2>
-  <p>जानकारी भरने के बाद WhatsApp खुलेगा। राइड तभी पक्की मानी जाएगी जब संचालन टीम पुष्टि करे।</p>
-  <form id="bookingForm">
-    <input name="name" placeholder="आपका नाम" required>
-    <input name="phone" placeholder="आपका मोबाइल नंबर" inputmode="tel" pattern="[0-9]{10}" maxlength="10" required>
-    <input name="pickup" placeholder="कहां से जाना है?" required>
-    <input name="drop" placeholder="कहां तक जाना है?" required>
-    <button class="btn" type="submit">WhatsApp पर पूछताछ भेजें</button>
-  </form>
-</section>
-
-<section class="wrap" id="driver">
-  <h2>ड्राइवर बनना चाहते हैं?</h2>
-  <p>अपनी बुनियादी जानकारी भेजें। दस्तावेजों की जांच और लागू सरकारी अनुमति के बिना राइड सेवा शुरू न करें।</p>
-  <form id="driverForm">
-    <input name="name" placeholder="ड्राइवर का नाम" required>
-    <input name="phone" placeholder="मोबाइल नंबर" inputmode="tel" pattern="[0-9]{10}" maxlength="10" required>
-    <input name="city" placeholder="जिला / शहर" required>
-    <select name="vehicle" required><option value="">वाहन चुनें</option><option>मोटरसाइकिल</option><option>स्कूटर</option></select>
-    <button class="btn" type="submit">WhatsApp पर रजिस्ट्रेशन पूछताछ भेजें</button>
-  </form>
-  <p class="small">यह शुरुआती वेबसाइट नमूना है। फॉर्म की जानकारी WhatsApp संदेश के रूप में जाएगी; वेबसाइट पर कोई डेटाबेस या ऑनलाइन बुकिंग सिस्टम नहीं है।</p>
-</section>
-
-<section class="wrap" id="contact">
-  <div class="notice"><strong>महत्वपूर्ण:</strong> यह अभी केवल जानकारी और पूछताछ के लिए वेबसाइट है। बाइक टैक्सी सेवा शुरू करने से पहले उत्तर प्रदेश में लागू परिवहन विभाग के लाइसेंस, वाहन-परमिट, बीमा और ड्राइवर संबंधी नियमों की पुष्टि करें।</div>
-  <h2>संपर्क करें</h2>
-  <p>मोबाइल / WhatsApp: <strong>8512079266</strong></p>
-  <a class="btn" href="https://wa.me/918512079266">WhatsApp पर संपर्क करें</a>
-</section>
-
-<footer>© 2026 UP Bike Ride · सभी अधिकार सुरक्षित<br>सेवा की उपलब्धता और संचालन की पुष्टि संपर्क के बाद होगी।</footer>
-
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#f5f5f5;color:#222}
+header{background:#171717;color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:3}
+.logo{font-size:25px;font-weight:800}.logo span,.gold{color:#ffd21a}nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:white;text-decoration:none}
+.hero{padding:48px 6%;background:linear-gradient(120deg,#171717,#393939);color:white}.hero h1{font-size:36px;line-height:1.35}.hero p{font-size:19px;line-height:1.6}
+section{padding:28px 5%;scroll-margin-top:90px}.card{background:white;border-radius:17px;padding:22px;margin:14px auto;max-width:850px;box-shadow:0 5px 22px #0000000c}
+h2{font-size:27px;margin:0 0 12px}p{line-height:1.55}input,select{width:100%;padding:15px;margin:8px 0;border:1px solid #ccc;border-radius:11px;font-size:17px;background:white}
+button,.btn{display:block;width:100%;padding:16px;border:0;border-radius:11px;background:#ffd21a;color:#171717;font-size:17px;font-weight:bold;text-align:center;text-decoration:none;margin-top:10px;cursor:pointer}
+.result{font-size:23px;font-weight:bold;margin:16px 0}.muted{color:#666;font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.notice{background:#fff5cf;border-left:5px solid #d8ad00;padding:17px;border-radius:10px;line-height:1.6}footer{background:#171717;color:white;text-align:center;padding:24px}
+@media(max-width:600px){.hero h1{font-size:30px}.grid{grid-template-columns:1fr}nav{font-size:14px}}
+</style></head><body>
+<header><div class="logo">🏍️ UP <span>BIKE RIDE</span></div><nav><a href="#fare">किराया</a><a href="#booking">राइड पूछताछ</a><a href="#driver">ड्राइवर</a><a href="#status">स्थिति</a></nav></header>
+<div class="hero"><h1>आपकी यात्रा, <span class="gold">आपकी सवारी</span></h1><p>उत्तर प्रदेश के जिलों के लिए बाइक राइड संबंधी पूछताछ और अनुमानित किराया देखें।</p><a class="btn" style="max-width:260px" href="#booking">राइड पूछें</a></div>
+<section id="fare"><div class="card"><h2>💰 किराया अनुमान</h2><p>यात्रा की दूरी किलोमीटर में दर्ज करें।</p><input id="km" type="number" min="0.1" step="0.1" placeholder="दूरी किलोमीटर में"><button onclick="fare()">किराया कैलकुलेट करें</button><div class="result" id="fareout">अनुमानित किराया: ₹—</div><p class="muted">डेमो दर ₹10 प्रति किलोमीटर है। यह केवल अनुमान है; वास्तविक किराया और सेवा की पुष्टि अलग से होगी।</p></div></section>
+<section id="booking"><div class="card"><h2>🏍️ बाइक राइड की पूछताछ</h2><p>जानकारी भरने पर WhatsApp संदेश तैयार होगा। यह पक्की बुकिंग नहीं है।</p>
+<input id="rname" placeholder="आपका नाम"><input id="rphone" type="tel" placeholder="आपका मोबाइल नंबर">
+<div class="grid"><div><label>किस जिले से?</label><select id="from"><option value="">जिला चुनें</option><option>आगरा</option><option>अलीगढ़</option><option>अम्बेडकर नगर</option><option>अमेठी</option><option>अमरोहा</option><option>औरैया</option><option>अयोध्या</option><option>आजमगढ़</option><option>बागपत</option><option>बहराइच</option><option>बलिया</option><option>बलरामपुर</option><option>बाँदा</option><option>बाराबंकी</option><option>बरेली</option><option>बस्ती</option><option>भदोही</option><option>बिजनौर</option><option>बदायूँ</option><option>बुलन्दशहर</option><option>चन्दौली</option><option>चित्रकूट</option><option>देवरिया</option><option>एटा</option><option>इटावा</option><option>फ़र्रूख़ाबाद</option><option>फ़तेहपुर</option><option>फिरोजाबाद</option><option>गौतम बुद्ध नगर</option><option>गाजियाबाद</option><option>गाजीपुर</option><option>गोंडा</option><option>गोरखपुर</option><option>हमीरपुर</option><option>हापुड़</option><option>हरदोई</option><option>हाथरस</option><option>जालौन</option><option>जौनपुर</option><option>झाँसी</option><option>कन्नौज</option><option>कानपुर देहात</option><option>कानपुर नगर</option><option>कासगंज</option><option>कौशाम्बी</option><option>कुशीनगर</option><option>लखीमपुर खीरी</option><option>ललितपुर</option><option>लखनऊ</option><option>महाराजगंज</option><option>महोबा</option><option>मैनपुरी</option><option>मथुरा</option><option>मऊ</option><option>मेरठ</option><option>मिर्जापुर</option><option>मुरादाबाद</option><option>मुजफ्फरनगर</option><option>पीलीभीत</option><option>प्रतापगढ़</option><option>प्रयागराज</option><option>रायबरेली</option><option>रामपुर</option><option>सहारनपुर</option><option>सम्भल</option><option>सन्त कबीर नगर</option><option>शाहजहाँपुर</option><option>शामली</option><option>श्रावस्ती</option><option>सिद्धार्थनगर</option><option>सीतापुर</option><option>सोनभद्र</option><option>सुल्तानपुर</option><option>उन्नाव</option><option>वाराणसी</option></select></div><div><label>किस जिले तक?</label><select id="to"><option value="">जिला चुनें</option><option>आगरा</option><option>अलीगढ़</option><option>अम्बेडकर नगर</option><option>अमेठी</option><option>अमरोहा</option><option>औरैया</option><option>अयोध्या</option><option>आजमगढ़</option><option>बागपत</option><option>बहराइच</option><option>बलिया</option><option>बलरामपुर</option><option>बाँदा</option><option>बाराबंकी</option><option>बरेली</option><option>बस्ती</option><option>भदोही</option><option>बिजनौर</option><option>बदायूँ</option><option>बुलन्दशहर</option><option>चन्दौली</option><option>चित्रकूट</option><option>देवरिया</option><option>एटा</option><option>इटावा</option><option>फ़र्रूख़ाबाद</option><option>फ़तेहपुर</option><option>फिरोजाबाद</option><option>गौतम बुद्ध नगर</option><option>गाजियाबाद</option><option>गाजीपुर</option><option>गोंडा</option><option>गोरखपुर</option><option>हमीरपुर</option><option>हापुड़</option><option>हरदोई</option><option>हाथरस</option><option>जालौन</option><option>जौनपुर</option><option>झाँसी</option><option>कन्नौज</option><option>कानपुर देहात</option><option>कानपुर नगर</option><option>कासगंज</option><option>कौशाम्बी</option><option>कुशीनगर</option><option>लखीमपुर खीरी</option><option>ललितपुर</option><option>लखनऊ</option><option>महाराजगंज</option><option>महोबा</option><option>मैनपुरी</option><option>मथुरा</option><option>मऊ</option><option>मेरठ</option><option>मिर्जापुर</option><option>मुरादाबाद</option><option>मुजफ्फरनगर</option><option>पीलीभीत</option><option>प्रतापगढ़</option><option>प्रयागराज</option><option>रायबरेली</option><option>रामपुर</option><option>सहारनपुर</option><option>सम्भल</option><option>सन्त कबीर नगर</option><option>शाहजहाँपुर</option><option>शामली</option><option>श्रावस्ती</option><option>सिद्धार्थनगर</option><option>सीतापुर</option><option>सोनभद्र</option><option>सुल्तानपुर</option><option>उन्नाव</option><option>वाराणसी</option></select></div></div>
+<input id="fromplace" placeholder="पिकअप का पूरा स्थान / मोहल्ला"><input id="toplace" placeholder="ड्रॉप का पूरा स्थान / मोहल्ला"><input id="rkm" type="number" min="0.1" step="0.1" placeholder="अनुमानित दूरी (किलोमीटर)">
+<div class="result" id="bookingfare">अनुमानित किराया: ₹—</div><button onclick="fareForBooking()">किराया निकालें</button><button onclick="sendRide()">WhatsApp पर पूछताछ भेजें</button></div></section>
+<section id="driver"><div class="card"><h2>🛵 ड्राइवर बनना चाहते हैं?</h2><p>यह केवल शुरुआती पूछताछ फॉर्म है। जरूरी दस्तावेज़ों और लागू सरकारी अनुमति की जाँच के बिना राइड सेवा शुरू न करें।</p>
+<input id="dname" placeholder="ड्राइवर का नाम"><input id="dphone" type="tel" placeholder="मोबाइल नंबर"><select id="dcity"><option value="">जिला चुनें</option><option>आगरा</option><option>अलीगढ़</option><option>अम्बेडकर नगर</option><option>अमेठी</option><option>अमरोहा</option><option>औरैया</option><option>अयोध्या</option><option>आजमगढ़</option><option>बागपत</option><option>बहराइच</option><option>बलिया</option><option>बलरामपुर</option><option>बाँदा</option><option>बाराबंकी</option><option>बरेली</option><option>बस्ती</option><option>भदोही</option><option>बिजनौर</option><option>बदायूँ</option><option>बुलन्दशहर</option><option>चन्दौली</option><option>चित्रकूट</option><option>देवरिया</option><option>एटा</option><option>इटावा</option><option>फ़र्रूख़ाबाद</option><option>फ़तेहपुर</option><option>फिरोजाबाद</option><option>गौतम बुद्ध नगर</option><option>गाजियाबाद</option><option>गाजीपुर</option><option>गोंडा</option><option>गोरखपुर</option><option>हमीरपुर</option><option>हापुड़</option><option>हरदोई</option><option>हाथरस</option><option>जालौन</option><option>जौनपुर</option><option>झाँसी</option><option>कन्नौज</option><option>कानपुर देहात</option><option>कानपुर नगर</option><option>कासगंज</option><option>कौशाम्बी</option><option>कुशीनगर</option><option>लखीमपुर खीरी</option><option>ललितपुर</option><option>लखनऊ</option><option>महाराजगंज</option><option>महोबा</option><option>मैनपुरी</option><option>मथुरा</option><option>मऊ</option><option>मेरठ</option><option>मिर्जापुर</option><option>मुरादाबाद</option><option>मुजफ्फरनगर</option><option>पीलीभीत</option><option>प्रतापगढ़</option><option>प्रयागराज</option><option>रायबरेली</option><option>रामपुर</option><option>सहारनपुर</option><option>सम्भल</option><option>सन्त कबीर नगर</option><option>शाहजहाँपुर</option><option>शामली</option><option>श्रावस्ती</option><option>सिद्धार्थनगर</option><option>सीतापुर</option><option>सोनभद्र</option><option>सुल्तानपुर</option><option>उन्नाव</option><option>वाराणसी</option></select><select id="vehicle"><option value="">वाहन चुनें</option><option>मोटरसाइकिल</option><option>स्कूटर</option></select><button onclick="sendDriver()">WhatsApp पर ड्राइवर पूछताछ भेजें</button></div></section>
+<section id="status"><div class="card"><h2>📋 पूछताछ की स्थिति</h2><p>अभी लाइव ट्रैकिंग या बुकिंग डेटाबेस उपलब्ध नहीं है। पूछताछ की स्थिति WhatsApp पर पूछें।</p><a class="btn" href="https://wa.me/918512079266?text=UP%20Bike%20Ride%20-%20Meri%20puchhtach%20ki%20sthiti%20batayein" target="_blank" rel="noopener">WhatsApp पर स्थिति पूछें</a></div></section>
+<section><div class="notice"><b>महत्वपूर्ण:</b> यह केवल जानकारी और पूछताछ के लिए डेमो वेबसाइट है। वास्तविक सेवा शुरू करने से पहले अभिभावक की मदद से उत्तर प्रदेश में लागू लाइसेंस, परमिट, बीमा और ड्राइवर सत्यापन के नियमों की पुष्टि करें। इस वेबसाइट में सुरक्षित एडमिन लॉगिन, ग्राहक डेटाबेस, ऑनलाइन भुगतान या लाइव राइड ट्रैकिंग शामिल नहीं है।</div></section>
+<footer>© UP BIKE RIDE | डेमो वेबसाइट</footer>
 <script>
-const CONTACT = "918512079266";
-function sendForm(formId, title, fields) {
-  document.getElementById(formId).addEventListener("submit", function(e) {
-    e.preventDefault();
-    const data = new FormData(this);
-    const lines = fields.map(([key,label]) => `${label}: ${data.get(key)}`);
-    const message = encodeURIComponent(`${title}\n${lines.join("\n")}`);
-    window.open(`https://wa.me/${CONTACT}?text=${message}`, "_blank");
-  });
-}
-sendForm("bookingForm","UP Bike Ride - राइड पूछताछ",[["name","नाम"],["phone","मोबाइल"],["pickup","पिकअप"],["drop","ड्रॉप"]]);
-sendForm("driverForm","UP Bike Ride - ड्राइवर रजिस्ट्रेशन पूछताछ",[["name","नाम"],["phone","मोबाइल"],["city","जिला/शहर"],["vehicle","वाहन"]]);
-</script>
-</body>
-</html>
+const WA="918512079266";
+function fareValue(v){const n=Number(v);return Number.isFinite(n)&&n>0?Math.ceil(n*10):null}
+function fare(){const f=fareValue(document.getElementById('km').value);document.getElementById('fareout').textContent=f===null?'कृपया सही दूरी दर्ज करें।':'अनुमानित किराया: ₹'+f.toLocaleString('en-IN')}
+function fareForBooking(){const f=fareValue(document.getElementById('rkm').value);document.getElementById('bookingfare').textContent=f===null?'कृपया सही दूरी दर्ज करें।':'अनुमानित किराया: ₹'+f.toLocaleString('en-IN')}
+function openWA(msg){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank')}
+function sendRide(){let v=['rname','rphone','from','to','fromplace','toplace','rkm'].map(id=>document.getElementById(id).value.trim());if(v.some(x=>!x)){alert('कृपया सभी जानकारी भरें।');return}let f=fareValue(v[6]);if(!f){alert('दूरी सही दर्ज करें।');return}openWA('UP Bike Ride पूछताछ\nनाम: '+v[0]+'\nमोबाइल: '+v[1]+'\nजिला: '+v[2]+' से '+v[3]+'\nपिकअप: '+v[4]+'\nड्रॉप: '+v[5]+'\nदूरी: '+v[6]+' KM\nडेमो अनुमान: ₹'+f+' (पुष्टि बाकी)')}
+function sendDriver(){let v=['dname','dphone','dcity','vehicle'].map(id=>document.getElementById(id).value.trim());if(v.some(x=>!x)){alert('कृपया सभी जानकारी भरें।');return}openWA('UP Bike Ride ड्राइवर पूछताछ\nनाम: '+v[0]+'\nमोबाइल: '+v[1]+'\nजिला: '+v[2]+'\nवाहन: '+v[3])}
+</script></body></html>
